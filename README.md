@@ -5,7 +5,7 @@ I design and support hybrid cloud solutions across **core, edge, and far-edge**,
 
 ### Currently working on
 - **[1n1-microshift-ci](https://github.com/arthur-r-oliveira/1n1-microshift-ci)** — CI for the 1+1 MicroShift failover pattern with Keepalived that I documented in [KCS 7127121](https://access.redhat.com/solutions/7127121): fresh install on every run, fault injection including split brain, and published measurements
-- **[prp-on-openshift](https://github.com/arthur-r-oliveira/prp-on-openshift)** — Ansible automation for Single Node OpenShift on KVM/libvirt (Agent-based Installer), PRP topologies, and CI-verified failover
+- **[prp-on-openshift](https://github.com/arthur-r-oliveira/prp-on-openshift)** — Ansible automation for OpenShift on KVM/libvirt (Agent-based Installer), PRP topologies, and CI-verified failover
 - **[quarkus-prp-bench](https://github.com/arthur-r-oliveira/quarkus-prp-bench)** — Quarkus + Vert.x UDP load/observability tool for PRP underlays (loss, p99.9, jitter, per-LAN redundancy), also used to compare UBI, Red Hat Hardened Images and Lightwell with side-by-side CVE scans
 - **Upstream / ecosystem** — refreshed NVIDIA's [GPU with Red Hat Device Edge guide](https://docs.nvidia.com/datacenter/cloud-native/edge/latest/nvidia-gpu-with-device-edge.html) ([cloud-native-docs #358](https://github.com/NVIDIA/cloud-native-docs/pull/358)); Architect and contributor for the [RHPDS edge appliance showroom](https://github.com/rhpds/edge-applicances-rhim-microshift-showroom)
 
